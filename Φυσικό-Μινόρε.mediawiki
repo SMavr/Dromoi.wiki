@@ -1,7 +1,6 @@
 ==  Δρόμος ==
 
 {| class="wikitable" style="margin:auto"
-|+ Caption text
 |-
 ! Header text !! Header text !! Header text
 |-
