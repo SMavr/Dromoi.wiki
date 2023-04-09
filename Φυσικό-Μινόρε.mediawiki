@@ -1,12 +1,10 @@
 ==  Δρόμος ==
 
-{| class="wikitable" style="margin:auto"
+{| class="wikitable" style="margin:auto; "
 |-
-! Header text !! Header text !! Header text
+| Re || Mi || Fa || Sol || La || Sib || Do || Re
 |-
-| Example || Example || Example
+| 1 || 1 || 2 || 4 || 1 || 2 || 2 || 4 
 |-
-| Example || Example || Example
-|-
-| colspan="2" | Example || Example
+| colspan="4" | La|| colspan="4" | Re 
 |}
