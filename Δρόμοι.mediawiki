@@ -1,0 +1,32 @@
+==  Φυσικό Μινόρε ==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa || Sol || La || Sib || Do || Re
+|-
+| 1 || 1 || 2 || 4 || 1 || 2 || 2 || 4 
+|- style="font-style: italic; color: green;"
+| colspan="4" | La|| colspan="4" | Re 
+|}
+
+==  Αρμονικό Μινόρε ==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa || Sol || La || Sib || Do# || Re
+|-
+| 1 || 1 || 2 || 4 || 1 || 2 || 2 || 3 
+|- style="font-style: italic; color: green;"
+| colspan="4" | La|| colspan="4" | Re 
+|}
+
+==  Νιαβέντι ==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa || Sol# || La || Sib || Do# || Re
+|-
+| 1 || 2 || 3 || 1 || 2 || 3 || 2 || 3 
+|- style="font-style: italic; color: green;"
+| colspan="3" | La|| colspan="5" | Re 
+|}
