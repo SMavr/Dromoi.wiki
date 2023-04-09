@@ -1,6 +1,6 @@
 ==  Δρόμος ==
 
-{| class="wikitable" style="margin:auto; "
+{| class="wikitable"  style="margin:auto; "
 |-
 | Re || Mi || Fa || Sol || La || Sib || Do || Re
 |-
