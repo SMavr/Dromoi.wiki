@@ -1,4 +1,4 @@
-==  Φυσικό Μινόρε ==
+==  Φυσικό Μινόρε  Re-==
 
 {| class="wikitable"  style="margin:auto; "
 |-
@@ -9,7 +9,7 @@
 | colspan="4" | La|| colspan="4" | Re 
 |}
 
-==  Αρμονικό Μινόρε ==
+==  Αρμονικό Μινόρε Re-==
 
 {| class="wikitable"  style="margin:auto; "
 |-
@@ -20,7 +20,7 @@
 | colspan="4" | La|| colspan="4" | Re 
 |}
 
-==  Νιαβέντι ==
+==  Νιαβέντι Re-==
 
 {| class="wikitable"  style="margin:auto; "
 |-
@@ -32,7 +32,7 @@
 |}
 
 
-== Νιγρίς ή Ποιμενικός ==
+== Νιγρίς ή Ποιμενικός Re-==
 
 {| class="wikitable"  style="margin:auto; "
 |-
