@@ -76,3 +76,14 @@
 | colspan="2" | La|| colspan="6" | Re 
 |}
 
+== Φυσικό Re+==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa# || Sol || La || Si || Do# || Re
+|-
+| 2 || 4 || 1 || 2 || 1 || 2 || 2 || 3
+|-
+| colspan="2" | La|| colspan="6" | Re 
+|}
+
