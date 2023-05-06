@@ -95,5 +95,16 @@
 |-
 | 3 || 1 || 2 || 3 || 1 || 2 || 2 || 3
 |-
-| colspan="1" | La|| colspan="6" | Re 
+| colspan="1" | La|| colspan="7" | Re 
+|}
+
+== Χουζάμ Re+==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Fa || Fa# || Sol || La || Sib || Do# || Re
+|-
+| 3 || 1 || 2 || 3 || 1 || 2 || 2 || 3
+|-
+| colspan="1" | La|| colspan="7" | Re 
 |}
