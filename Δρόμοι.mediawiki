@@ -80,10 +80,20 @@
 
 {| class="wikitable"  style="margin:auto; "
 |-
-| Re || Mi || Fa# || Sol || La || Si || Do# || Re
+| Re || Mi || Fa# || Sol || La || Si || '''Do#''' || Re
 |-
 | 2 || 4 || 1 || 2 || 1 || 2 || 2 || 3
 |-
 | colspan="2" | La|| colspan="6" | Re 
 |}
 
+== Σεγκιάχ Re+==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa# || Sol || La || Si || '''Do#'''|| Re
+|-
+| 3 || 1 || 2 || 3 || 1 || 2 || 2 || 3
+|-
+| colspan="1" | La|| colspan="6" | Re 
+|}
