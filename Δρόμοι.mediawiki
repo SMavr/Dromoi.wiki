@@ -64,3 +64,15 @@
 |-
 | colspan="2" | La|| colspan="6" | Re 
 |}
+
+== Πειραιώτικος Re+==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mib || Fa# || Sol# || La || Sib || Do# || Re
+|-
+| 1 || 2 || 1 || 1 || 2 || 3 || 2 || 3
+|-
+| colspan="2" | La|| colspan="6" | Re 
+|}
+
