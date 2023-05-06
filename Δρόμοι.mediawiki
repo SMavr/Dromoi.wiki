@@ -30,3 +30,15 @@
 |- style="font-style: italic; color: green;"
 | colspan="3" | La|| colspan="5" | Re 
 |}
+
+
+== Νιγρίς ή Ποιμενικός ==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mi || Fa || Sol# || La || Si || Do || Re
+|-
+| 1 || 2 || 3 || 1 || 2 || 1 || 2 || 4
+|-
+| colspan="3" | La|| colspan="5" | Re 
+|}
