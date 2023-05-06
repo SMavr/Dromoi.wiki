@@ -42,3 +42,14 @@
 |-
 | colspan="3" | La|| colspan="5" | Re 
 |}
+
+== Χιτζάζ Re+==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mib || Fa# || Sol || La || Sib || Do || Re
+|-
+| 2 || 3 || 1 || 2 || 1 || 2 || 2 || 4
+|-
+| colspan="2" | La|| colspan="6" | Re 
+|}
