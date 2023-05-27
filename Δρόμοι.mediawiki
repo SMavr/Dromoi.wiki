@@ -108,3 +108,23 @@
 |-
 | colspan="1" | La|| colspan="7" | Re 
 |}
+
+== Ουσάκ Re-==
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mib || Fa || Sol || La || Sib || Do || Re
+|-
+| 1 || 2 || 2 || 4 || 1 || 2 || 2 || 4
+|-
+| colspan="4" | La|| colspan="4" | Re 
+|}
+
+{| class="wikitable"  style="margin:auto; "
+|-
+| Re || Mib || Fa || Sol || La || Sib || Do || Re
+|-
+| 2 || 3 || 1 || 2 || 1 || 2 || 2 || 4
+|-
+| colspan="2" | La|| colspan="6" | Re 
+|}
